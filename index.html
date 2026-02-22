@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Plant Tracker</title>
+  </head>
+  <body>
+    <header
+      class="bg-white border-b border-gray-300 shadow-2xs sticky top-0 z-10"
+    >
+      <section class="w-10/12 mx-auto p-10 flex flex-col gap-5">
+        <h1 class="text-3xl text-green-400 font-extrabold">Plant Tracker</h1>
+        <div class="flex gap-3">
+          <div class="px-8 py-2 rounded-sm w-full bg-yellow-100">
+            <span id="total">0</span>
+            <p>Total</p>
+          </div>
+          <div class="px-8 py-2 rounded-sm w-full bg-green-200">
+            <span id="thriving">0</span>
+            <p>Thriving</p>
+          </div>
+          <div class="px-8 py-2 rounded-sm w-full bg-pink-200">
+            <span id="struggling">0</span>
+            <p>Struggling</p>
+          </div>
+        </div>
+      </section>
+    </header>
+
+    <main class="w-10/12 mx-auto p-10">
+      <div id="all-nav-btns" class="flex gap-5">
+        <div>
+          <button
+            id="nav-all"
+            class="bg-blue-800 text-white btn btn-soft btn-primary px-6"
+          >
+            All
+          </button>
+        </div>
+
+        <div>
+          <button id="nav-thrive" class="btn btn-soft btn-primary px-6">
+            Thriving
+          </button>
+        </div>
+
+        <div>
+          <button id="nav-struggle" class="btn btn-soft btn-primary px-6">
+            Struggling
+          </button>
+        </div>
+      </div>
+
+      <div id="all-cards" class="mt-5 space-y-5">
+        <!-- CARD-1 -->
+        <div
+          class="info-card flex justify-between border border-gray-200 p-5 shadow-2xs"
+        >
+          <div class="space-y-3">
+            <h2 class="plant-name text-2xl font-bold">Plant Name 1</h2>
+            <p class="latin-name text-neutral/40 text-[14px]">Latin Name</p>
+
+            <!-- FILTER -->
+            <div>
+              <span class="light bg-gray-200 rounded-sm py-1 px-2"
+                >Bright Indicate</span
+              >
+              <span class="water bg-gray-200 rounded-sm py-1 px-2">Weekly</span>
+            </div>
+
+            <p class="py-1 px-2 border border-gray-300 rounded-sm w-fit stats">
+              No Application
+            </p>
+            <p class="note text-neutral/40 text-[14px]">
+              New leaf unfurling by the east window
+            </p>
+
+            <div>
+              <!-- THRIVE & STRUGGLE BUTTONS -->
+              <button id="thrive-btn" class="btn btn-accent btn-soft">
+                Thriving
+              </button>
+              <button id="struggle-btn" class="btn btn-soft btn-secondary">
+                Struggling
+              </button>
+            </div>
+          </div>
+          <div>
+            <!-- DELETE BUTTON -->
+            <button id="delete-btn" class="btn btn-sm btn-soft">Delete</button>
+          </div>
+        </div>
+        <!-- CARD-2 -->
+        <div
+          class="info-card flex justify-between border border-gray-200 p-5 shadow-2xs"
+        >
+          <div class="space-y-3">
+            <h2 class="plant-name text-2xl font-bold">Plant Name 2</h2>
+            <p class="latin-name text-neutral/40 text-[14px]">lo lo lo</p>
+
+            <!-- FILTER -->
+            <div>
+              <span class="light bg-gray-200 rounded-sm py-1 px-2"
+                >Bright Indicate</span
+              >
+              <span class="water bg-gray-200 rounded-sm py-1 px-2">Weekly</span>
+            </div>
+
+            <div
+              class="py-1 px-2 border border-gray-300 rounded-sm w-fit stats"
+            >
+              No Application
+            </div>
+            <p class="note text-neutral/40 text-[14px]">
+              New leaf unfurling by the east window
+            </p>
+
+            <div>
+              <!-- THRIVE & STRUGGLE BUTTONS -->
+              <button id="thrive-btn" class="btn btn-accent btn-soft">
+                Thriving
+              </button>
+              <button id="struggle-btn" class="btn btn-soft btn-secondary">
+                Struggling
+              </button>
+            </div>
+          </div>
+          <div>
+            <!-- DELETE BUTTON -->
+            <button id="delete-btn" class="btn btn-sm btn-soft">Delete</button>
+          </div>
+        </div>
+        <!-- CARD-3 -->
+        <div
+          class="info-card flex justify-between border border-gray-200 p-5 shadow-2xs"
+        >
+          <div class="space-y-3">
+            <h2 class="plant-name text-2xl font-bold">Plant Name 3</h2>
+            <p class="latin-name text-neutral/40 text-[14px]">Latin Name</p>
+
+            <!-- FILTER -->
+            <div>
+              <span class="light bg-gray-200 rounded-sm py-1 px-2"
+                >Bright Indicate</span
+              >
+              <span class="water bg-gray-200 rounded-sm py-1 px-2">Weekly</span>
+            </div>
+
+            <div
+              class="py-1 px-2 border border-gray-300 rounded-sm w-fit stats"
+            >
+              No Application
+            </div>
+            <p class="note text-neutral/40 text-[14px]">
+              New leaf unfurling by the east window
+            </p>
+
+            <div>
+              <!-- THRIVE & STRUGGLE BUTTONS -->
+              <button id="thrive-btn" class="btn btn-accent btn-soft">
+                Thriving
+              </button>
+              <button id="struggle-btn" class="btn btn-soft btn-secondary">
+                Struggling
+              </button>
+            </div>
+          </div>
+          <div>
+            <!-- DELETE BUTTON -->
+            <button id="delete-btn" class="btn btn-sm btn-soft">Delete</button>
+          </div>
+        </div>
+        <!-- CARD-4 -->
+        <div
+          class="info-card flex justify-between border border-gray-200 p-5 shadow-2xs"
+        >
+          <div class="space-y-3">
+            <h2 class="plant-name text-2xl font-bold">Plant Name 4</h2>
+            <p class="latin-name text-neutral/40 text-[14px]">Latin Name</p>
+
+            <!-- FILTER -->
+            <div>
+              <span class="light bg-gray-200 rounded-sm py-1 px-2"
+                >Bright Indicate</span
+              >
+              <span class="water bg-gray-200 rounded-sm py-1 px-2">Weekly</span>
+            </div>
+
+            <div
+              class="py-1 px-2 border border-gray-300 rounded-sm w-fit stats"
+            >
+              No Application
+            </div>
+            <p class="note text-neutral/40 text-[14px]">
+              New leaf unfurling by the east window
+            </p>
+
+            <div>
+              <!-- THRIVE & STRUGGLE BUTTONS -->
+              <button id="thrive-btn" class="btn btn-accent btn-soft">
+                Thriving
+              </button>
+              <button id="struggle-btn" class="btn btn-soft btn-secondary">
+                Struggling
+              </button>
+            </div>
+          </div>
+          <div>
+            <!-- DELETE BUTTON -->
+            <button id="delete-btn" class="btn btn-sm btn-soft">Delete</button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="scrips.js"></script>
+  </body>
+</html>
